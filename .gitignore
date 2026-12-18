@@ -1,0 +1,4 @@
+/cpp/scene_editor
+/cpp/scene_editor.exe
+/rust/target/
+*.o
